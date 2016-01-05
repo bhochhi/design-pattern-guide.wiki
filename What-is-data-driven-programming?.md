@@ -1,3 +1,9 @@
+We use data driven techniques all the time without giving much thought to it. 
+
+When doing data driven programming, one clearly distinguishes code from the data structures on which it acts, and designs both so that one can make changes to the logic of the program by editing not the code but the data structure. 
+
+Data driven 
+
 Data driven programming is a programming model where the data itself controls the flow of the program and not the program logic. It is a model where you control the flow by offering different data sets to the program where the program logic is some generic form of flow or of state-changes. Consider following example:
 
 
