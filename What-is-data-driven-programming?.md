@@ -29,4 +29,4 @@ go = function(x)
 end
 ```
 
-You can see the out of the program is determined by data being passed. So, data is controlling the program flow. 
+You can see the output of the program is determined by data being passed. So, data is controlling the program flow. 
