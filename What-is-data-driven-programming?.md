@@ -1,5 +1,7 @@
 We use data driven techniques all the time without giving much thought to it. 
 
+Think how you change your design best of the user feedback, may be using A/B testing. I think that is Data-driven design.
+
 When doing data driven programming, one clearly distinguishes code from the data structures on which it acts, and designs both so that one can make changes to the logic of the program by editing not the code but the data structure. 
 
 Data driven 
