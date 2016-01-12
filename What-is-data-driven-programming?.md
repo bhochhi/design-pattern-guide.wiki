@@ -1,6 +1,19 @@
+Terms:
+data-driven design
+data-driven programming
+data-oriented design
+object-oriented design
+object-oriented programming
+domain-driven design
+
+
 We use data driven techniques all the time without giving much thought to it. 
 
 Think how you change your design best of the user feedback, may be using A/B testing. I think that is Data-driven design.
+
+Based on the data access pattern, you design your database. Similarly, based on how data is accessed and manipulated for better performance you need to design your data data-structure, which I call data oriented design. 
+
+
 
 When doing data driven programming, one clearly distinguishes code from the data structures on which it acts, and designs both so that one can make changes to the logic of the program by editing not the code but the data structure. 
 
