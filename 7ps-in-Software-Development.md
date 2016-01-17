@@ -1,0 +1,9 @@
+ All I was trying to do was just reorganize my thoughts on what drives us to use certain approaches, tools and techniques during building the software products. I know it's the way we understand the nature of problem dictates everything what we do to solve the problem.  And everything is about making the choices.  It starts with the development/design approaches. Test Driven Development, Behavior Driven Development, Object Oriented Analysis and Design,  Domain Driven Design,   Data Driven Design, Responsibility Driven Design are few to list and you should be able to follow multiple approaches in a project as some of them are just extension of others. Choosing these approaches mean you decided how you want to view your problem, what is in the center of problem solving? What kind of questions you will start asking?
+
+Next, is paradigm, once you decide certain way to approach the problem, it will give you certain way to think about the solution. Imperative paradigm: thinking like steps of commands, "First do this, then do that" style. Functional paradigm: thinking y = f(x), x is input and y is output of function f, Function are first class citizen. Object-Oriented paradigm: thinking and comparing every entities and actors in the solution similar to real world objects, which will have certain properties and certain behaviours. And these object interacts to resolve the problem. 
+
+Third is Programming, We will choose programming language. Some programming languages support multiple paradigm while other specialize on only one. 
+
+After this everything like, principles and patterns should fall into the place. You recognize recurring sub-problems in your program, know corresponding design patterns solutions to apply, design patterns will then promise certain principles. Simple right?
+
+
