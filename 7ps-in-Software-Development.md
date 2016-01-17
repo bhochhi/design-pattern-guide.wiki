@@ -5,5 +5,5 @@ Next, is paradigm, once you decide certain way to approach the problem, it will 
 Third is Programming, We will choose programming language. Some programming languages support multiple paradigm while other specialize on only one. 
 
 After this everything like, principles and patterns should fall into the place. You recognize recurring sub-problems in your program, know corresponding design patterns solutions to apply, design patterns will then promise certain principles. Simple right?
-
+![ppppppp](https://github.com/bhochhi/design-pattern-guide/blob/master/pppppp.png)
 
