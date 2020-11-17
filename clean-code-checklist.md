@@ -2,7 +2,7 @@
 * Code is clean if it can be understood easily by everyone on the team. With Understandability comes readability, changeability, extensibility and maintainability. All the things needed to keep a project going over a long time without accumulating up a large amount of technical debt.
 ![](https://github.com/bhochhi/design-pattern-guide/blob/master/why-clean-code.png)
 
-* Writing clean code from the start in a project is an investment in keeping the Cost of Change(CoC) as constant as possible throughout the lifecycle of a software product. Building the house analogy applies here. If you spend little more initially during the foundation, your maintenance cost will be less compare to house that were built quick and dirty.
+* Writing clean code from the start in a project is an investment in keeping the Cost of Change (CoC) as constant as possible throughout the lifecycle of a software product. Building the house analogy applies here. If you spend little more initially during the foundation, your maintenance cost will be less compare to house that were built quick and dirty.
 * _In Clean Code, Bugs Cannot Hide_  
 Most software defects are introduced when changing existing code. The reason behind this is that the developer changing the code cannot fully grasp the effects of the changes made. Clean code minimizes the risk of introducing defects by making the code as easy to understand as possible.
 
@@ -34,19 +34,19 @@ The code is hard to understand. Therefore, any change takes additional time to f
 __Class Design__
 * _Single Responsibility Principles (SRP)_  
 A class should have one, and only one, reason to change.
-* _Open Closed Principle(OCP)_  
+* _Open Closed Principle (OCP)_  
 You should be able to extend a classes behaviour without modifying it.
-* _Liskov Substitution Principle(LSP)_  
+* _Liskov Substitution Principle (LSP)_  
 Derived classes must be substitutable for their base classes.
-* _Dependency Inversion Principle(DIP)_  
+* _Dependency Inversion Principle (DIP)_  
 Depends on abstraction, not on concretions.
-* _Interface Segregation Principle(ISP)_  
+* _Interface Segregation Principle (ISP)_  
 Make fine grained interfaces that are client-specific.
 * _Classes should be small_  
 Smaller classes are easier to grasp. Classes should be smaller than about 100 lines of code, Otherwise, it is hard to spot how the class does its job and it probably does more than a single job.
 
 __Package Cohesion__
-* _Release Reuse Equivalency Principle(RREP)_  
+* _Release Reuse Equivalency Principle (RREP)_  
 The granule of reuse is the granule of release.
 * _Common Closure Principle_  
 Classes that changes together are packaged together.
@@ -54,16 +54,16 @@ Classes that changes together are packaged together.
 Classes that are used together are packaged together.
 
 __Package Coupling__
-* _Acyclic Dependencies Principle(ADP)_  
+* _Acyclic Dependencies Principle (ADP)_  
 The dependency graph of packages must have no cycles. 
-* _Stable Dependencies Principle(SDP)_  
+* _Stable Dependencies Principle (SDP)_  
 Depend in the direction of stability.
-* _Stable Abstractions Principle(SAP)_  
+* _Stable Abstractions Principle (SAP)_  
 Abstractness increses with stability.
 
 __General__
 * _Follow Standard Convention_  
-Coding-, architecture-, design guidelines( check them with tools).
+Coding-, architecture-, design guidelines (check them with tools).
 * _Keep it Simple, Stupid (KISS)_  
 Simpler is always better. Reduce complexity as much as possible.
 * _Boy Scout Rule_  
@@ -89,7 +89,7 @@ When you make a decision in your code, make sure you make it precisely. Know why
 * _Prefer Polymorphism To If/Else or Switch/Case_  
 "ONE SWITCH": There may be no more than one switch statement for a given type of selection. There cases in that switch statement must create polymorphic objects that take the place of other such switch statements in the rest of the system.
 * _Symmetry/Analogy_  
-Favour symmetric designs(e.g. Load-Save) and design that follow analogies.
+Favour symmetric designs (e.g. Load-Save) and design that follow analogies.
 * _Separate Multi-Threading Code_  
 Do not mix code that handles multi-threading aspects with the rest of the code. Separate them into different classes.
 * _Misplaced Responsibility_  
@@ -151,7 +151,7 @@ Boundary conditions are hard to keep track of. Put the processing of them in one
 * _Prefer Dedicated Value Objects to Primitives Types_  
 Instead of passing primitives types, use dedicated primitive types.
 * _Poorly Written Comment_  
-Comment does not add any value(redundant to code), is not well formed not correct grammar/spelling.
+Comment does not add any value (redundant to code), is not well formed not correct grammar/spelling.
 * _Obvious Behaviour is Unimplemented_  
 Violations of "the Principle of Least Astonishment". What you expect is what you get.
 * _Hidden Logical Dependency_  
@@ -220,8 +220,8 @@ Exceptions can be swallowed only if the exceptional case is completely resolved 
 _Always have a Running System_  
 Change your system in small steps, from a running state to a running state.
  1. _Identify Features_  
-Identify the existing features in your code and prioritize them according to how relevant they are for future development(likelihood and risk of change). 
+Identify the existing features in your code and prioritize them according to how relevant they are for future development (likelihood and risk of change). 
  2. _Introduce Boundary Interfaces for Testability_  
-Refactor the boundaries of your system to interfaces so that you can  simulate the environment with test doubles(fakes, mocks, stubs, simulators).
+Refactor the boundaries of your system to interfaces so that you can  simulate the environment with test doubles (fakes, mocks, stubs, simulators).
  3. _Write Feature Acceptance Tests_  
 Cover the feature with Acceptance Tests to establish a safety net for refactoring. 
